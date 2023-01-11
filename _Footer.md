@@ -1,1 +1,0 @@
-https://github.com/Skylumz/Sollumz.wiki.git
